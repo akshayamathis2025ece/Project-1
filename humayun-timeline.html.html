@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Humayun - Timeline</title>
+  <style>
+    /* Same styling as overview page */
+    body {
+      background-color: #f5f1ea;
+      font-family: Arial, sans-serif;
+      color: #4a433f;
+      margin: 20px;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #bfa67a;
+    }
+    header h1 {
+      color: #7d6651;
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 0.1em;
+    }
+    header p {
+      color: #a99f91;
+      font-style: italic;
+      margin-top: 5px;
+      font-size: 1.2em;
+    }
+    section {
+      max-width: 700px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px 30px;
+      border: 1px solid #d8cbb8;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(125, 102, 81, 0.1);
+    }
+    h2 {
+      color: #7d6651;
+      border-bottom: 2px solid #bfa67a;
+      padding-bottom: 5px;
+    }
+    ul.timeline {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul.timeline li {
+      margin-bottom: 15px;
+      border-left: 3px solid #bfa67a;
+      padding-left: 10px;
+      position: relative;
+    }
+    ul.timeline li::before {
+      content: '';
+      position: absolute;
+      left: -10px;
+      top: 5px;
+      width: 10px;
+      height: 10px;
+      background-color: #bfa67a;
+      border: 2px solid #7d6651;
+      border-radius: 50%;
+    }
+    /* Navigation buttons */
+    .nav-buttons {
+      max-width: 700px;
+      margin: 30px auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .nav-buttons a {
+      background-color: #bfa67a;
+      color: #7d6651;
+      padding: 8px 16px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+    .nav-buttons a:hover {
+      background-color: #7d6651;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Humayun</h1>
+    <p>Second Mughal Emperor of India (1508 – 1556)</p>
+  </header>
+
+  <section>
+    <h2>Timeline</h2>
+    <ul class="timeline">
+      <li><strong>1508:</strong> Humayun was born in Kabul.</li>
+      <li><strong>1530:</strong> Became Mughal Emperor after Babur’s death.</li>
+      <li><strong>1540:</strong> Defeated by Sher Shah Suri and went into exile.</li>
+      <li><strong>1555:</strong> Regained the throne of India.</li>
+      <li><strong>1556:</strong> Died after a fall in his library.</li>
+    </ul>
+  </section>
+
+  <div class="nav-buttons">
+    <a href="humayun-overview.html">&laquo; Previous</a>
+    <a href="humayun-achievements.html">Next &raquo;</a>
+  </div>
+
+</body>
+</html>
